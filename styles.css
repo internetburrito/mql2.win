@@ -93,6 +93,7 @@ main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
   border-radius: inherit;
 }
 
@@ -275,88 +276,43 @@ a.chip:hover,
   margin-top: 1.85rem;
 }
 
-.activity-top {
+.stat-row {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 0.75rem 1.5rem;
+  align-items: baseline;
+  gap: 0.35rem 1.75rem;
+  margin-top: 0.7rem;
 }
 
 .bigstat {
-  margin: 0.55rem 0 0;
+  margin: 0;
   color: var(--ink);
   font-family: var(--mono);
-  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  font-size: clamp(1.2rem, 2.3vw, 1.45rem);
   font-weight: 500;
   letter-spacing: -0.03em;
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 .substat {
-  margin: 0.35rem 0 0;
+  margin: 0.28rem 0 0;
   color: var(--muted);
   font-family: var(--mono);
   font-size: 0.75rem;
   letter-spacing: 0.01em;
 }
 
-.sidestats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem 1rem;
+.stat-figure {
   margin: 0;
   color: var(--prose);
   font-family: var(--mono);
-  font-size: 0.86rem;
-}
-
-.skyline {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 0.35rem;
-  margin-top: 1.15rem;
-}
-
-.col {
-  min-width: 0;
-}
-
-.track {
-  display: flex;
-  align-items: flex-end;
-  height: 76px;
-}
-
-.bar {
-  display: block;
-  width: 100%;
-  max-width: 1.45rem;
-  margin-inline: auto;
-  height: var(--h);
-  min-height: 3px;
-  border-radius: 3px 3px 0 0;
-  background: color-mix(in srgb, var(--accent) var(--mix), transparent);
-}
-
-.col:hover .bar,
-.col:focus-within .bar {
-  background: var(--accent);
-}
-
-.mlabel {
-  display: block;
-  margin-top: 0.45rem;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: -0.03em;
-  line-height: 1;
-  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
 }
 
 .asof {
-  margin: 0.7rem 0 0;
+  margin: 0.55rem 0 0;
   color: var(--faint);
   font-family: var(--mono);
   font-size: 0.68rem;
@@ -499,19 +455,7 @@ a:focus-visible {
     gap: 1.15rem 1.5rem;
   }
 
-  .track {
-    height: 64px;
-  }
-
-  .mlabel {
-    font-size: 0.56rem;
-  }
-
   .repo-grid {
     grid-template-columns: 1fr;
-  }
-
-  .sidestats {
-    width: 100%;
   }
 }
