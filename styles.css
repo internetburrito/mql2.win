@@ -336,6 +336,10 @@ a.chip:hover,
   background: rgba(237, 243, 238, 0.025);
 }
 
+.repo-grid li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .repo-head {
   display: flex;
   align-items: flex-start;
